@@ -124,8 +124,6 @@ I enjoy solving real business problems through software and continuously learnin
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: *(Add your LinkedIn)*
-- 🌐 Portfolio: *(Add your website)*
 - 📧 Email: **israelpraize5@gmail.com**
 
 ---
