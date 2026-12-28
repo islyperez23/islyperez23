@@ -7,7 +7,7 @@ Most of my work is in private repositories owned by clients. I can't share that 
 ## Selected work
 
 ### Hospital management system
-Offline-first system used by 12 staff at a Grade III health center.
+Offline-first system with 12 modules, used by staff in different roles at a Grade III health center.
 
 - **My part:** backend APIs, database design, authentication, role-based access, audit logging and Windows packaging. Another developer built most of the frontend, and I contributed to it in React.
 - **Built with:** React, Vite, Node.js, Express, SQLite, WebSockets, Electron
