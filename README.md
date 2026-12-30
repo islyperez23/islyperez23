@@ -2,7 +2,7 @@
 
 Full-stack developer in Kampala, Uganda. I build web and desktop applications with React, Node.js, TypeScript and SQLite, including offline-first systems that businesses use every day.
 
-Most of my work is in private repositories owned by clients. I can't share that code, but I'm happy to walk through the architecture and my decisions on a call.
+Most of my work is in private repositories owned by clients. I can't share that code, but I'm always happy to walk through the architecture and my decisions.
 
 ## Selected work
 
